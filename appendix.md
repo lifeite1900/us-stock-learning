@@ -42,6 +42,18 @@
 | L20 找茬：驳倒一份“热门股推荐” |  |  |  |
 | L21 周测 W3 与一页投资论点 |  |  |  |
 
+**第 4 周每日记录**
+
+| 课 | 日期 | 最重要的一个概念 | 没搞懂的点 |
+| --- | --- | --- | --- |
+| L22 仓位与再平衡 |  |  |  |
+| L23 买卖规则与决策日记 |  |  |  |
+| L24 暴跌之夜 |  |  |  |
+| L25 识别噪音与骗局 |  |  |  |
+| L26 非美国居民落地 |  |  |  |
+| L27 模拟盘复盘 |  |  |  |
+| L28 期末考与投资纪律 |  |  |  |
+
 **考试成绩**
 
 | 考试 | 日期 | 得分 | 薄弱点 |
@@ -123,6 +135,21 @@
 - **衰退（NBER 的定义）**：经济活动出现显著下滑，波及整个经济，并持续数月以上；官方宣布往往滞后。
 - **拉高出货**：先用虚假或误导的消息抬高股价，再卖出自己的持仓。
 - **红旗**：提示可能有诈的警示信号，比如催你马上买、声称内幕、承诺保证收益。
+
+**第 4 周**
+
+- **仓位上限**：能接受的亏损 ÷ 预期的最大跌幅。
+- **核心与卫星**：核心是宽基指数 ETF，占大头；卫星是你研究过的个股，总量设上限。
+- **盘前盘后交易**：美东 9:30–16:00 之外的交易，成交少、价差大、波动大，很多券商只接受限价单。
+- **熔断**：标普 500 单日下跌 7% 或 13%（美东 15:25 之前触发）时，全市场停牌 15 分钟；下跌 20% 当天休市。
+- **涨跌停价格带（LULD）**：个股价格触及价格带、15 秒内没有回来，就暂停 5 分钟。
+- **模拟盘**：用虚拟资金练流程，不动真钱。
+- **过程评分**：按事先写好的检查项给每笔交易打分，用来区分“运气”和“流程”。
+- **複委託**：通过台湾券商委托海外券商成交。
+- **SIPC**：补偿券商倒闭时客户账户里缺失的资产，最高 50 万美元（其中现金最多 25 万）；不保市值下跌。
+- **W-8BEN**：非美国居民个人向券商提交的税务表；一般从签署日起到第三个日历年年底有效，信息变化要在 30 天内通知并重交。
+- **Form CRS**：券商或投资顾问提交的客户关系摘要，上面的联系方式可以用来核实对方身份。
+- **一听、二挂、三查证**：台湾警政署的反诈提醒：可疑来电先挂断，再用官方渠道查证。
 
 ## 错题本与决策日记模板
 
@@ -229,3 +256,14 @@
 - [NBER：商业周期日期认定程序的常见问题](https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions)
 - [Investor.gov：拉高出货骗局](https://www.investor.gov/protect-your-investments/fraud/types-fraud/pump-and-dump-schemes)
 - [Investor.gov：想买最新的热门股？先了解基于社交媒体的短线交易风险（2021 年投资者警示）](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-thinking-about-investing-latest-hot-stock-understand-significant-risks-short-term)
+
+**第 22–28 课：组合与纪律**
+
+- [Investor.gov：资产配置与分散](https://www.investor.gov/introduction-investing/getting-started/asset-allocation)：再平衡的例子。
+- [Investor.gov：盘前盘后交易的风险](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-42)
+- [Investor.gov：股市熔断机制](https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers)：包括个股的涨跌停价格带。
+- [Investor.gov：群聊骗局投资者警示（2025-12-22）](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/gateway-to-investment-scams)：第 20、25 课引用。
+- [台湾内政部：165 反诈提醒“一听、二挂、三查证”](https://www.moi.gov.tw/News_Content.aspx%3Fn%3D2%26s%3D323333)
+- [SIPC：SIPC 保护什么](https://sipc.org/for-investors/what-sipc-protects)
+- [IRS：Form W-8BEN 填表说明](https://www.irs.gov/instructions/iw8ben)
+- [Taipei Times：台美税收协定相关报道（2026-11-16）](https://www.taipeitimes.com/News/taiwan/archives/2026/11/16/2003867839)
