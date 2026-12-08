@@ -1,6 +1,6 @@
 # 第 2 周 · 看懂公司
 
-[← 上一周](week1.md) · [目录](README.md)
+[← 上一周](week1.md) · [目录](README.md) · [下一周 →](week3.md)
 
 ## 第 8 课：公司怎么赚钱
 
@@ -337,4 +337,4 @@ EDGAR 对公众免费开放。
 
 ---
 
-[← 上一周](week1.md) · [目录](README.md)
+[← 上一周](week1.md) · [目录](README.md) · [下一周 →](week3.md)

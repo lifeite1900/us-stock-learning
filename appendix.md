@@ -30,6 +30,18 @@
 | L13 读一份 10-K |  |  |  |
 | L14 周测 W2 与公司体检表 |  |  |  |
 
+**第 3 周每日记录**
+
+| 课 | 日期 | 最重要的一个概念 | 没搞懂的点 |
+| --- | --- | --- | --- |
+| L15 价格与价值 |  |  |  |
+| L16 估值倍数与陷阱 |  |  |  |
+| L17 DCF 直觉与安全边际 |  |  |  |
+| L18 护城河 |  |  |  |
+| L19 利率与周期 |  |  |  |
+| L20 找茬：驳倒一份“热门股推荐” |  |  |  |
+| L21 周测 W3 与一页投资论点 |  |  |  |
+
 **考试成绩**
 
 | 考试 | 日期 | 得分 | 薄弱点 |
@@ -91,6 +103,26 @@
 - **EBITDA**：营业利润加回折旧摊销，粗略代表不算折旧时的经营利润，不是现金流。
 - **10-K、10-Q、EDGAR**：10-K 是年报，10-Q 是季报，都能在 SEC 的 EDGAR 免费查到。
 - **Item 1、1A、7、8**：10-K 里的业务、风险因素、管理层讨论与分析（MD&A）、财务报表。
+
+**第 3 周**
+
+- **市值与企业价值（EV）**：市值 = 股价 × 总股数；EV = 市值 + 净负债，近似于买下整家公司的总价。
+- **市盈率（P/E）**：股价 ÷ EPS。
+- **市销率（P/S）与市净率（P/B）**：市值 ÷ 营收；市值 ÷ 股东权益。
+- **EV/EBITDA**：企业价值 ÷ EBITDA，便于比较负债不同的公司，但忽略资本开支。
+- **自由现金流收益率**：FCF ÷ 市值，像公司的“利率”。
+- **股息率**：每股股息 ÷ 股价，只反映分红，不反映回购和留存。
+- **PEG**：P/E ÷ 利润增速（用百分数）。增速是预测，很容易错。
+- **现金流折现（DCF）**：把预测的未来自由现金流折算成今天的价值。
+- **折现率**：你要求的年回报，用来把未来的钱折成今天的价值；它越高，估值越低。
+- **终值**：预测期之后所有现金流的价值，折回今天；常常占 DCF 总价值的大头。
+- **敏感性分析**：只改一两个假设，看估值怎么变。
+- **安全边际**：你的价值估计比买入价高出来的那一截，给估值的错误留空间。
+- **护城河**：让竞争对手抢不走利润的持久优势。Morningstar 分五种来源：无形资产、转换成本、网络效应、成本优势、有效规模。
+- **联邦基金利率**：银行之间隔夜拆借的利率，由美联储的 FOMC 设定目标区间。
+- **衰退（NBER 的定义）**：经济活动出现显著下滑，波及整个经济，并持续数月以上；官方宣布往往滞后。
+- **拉高出货**：先用虚假或误导的消息抬高股价，再卖出自己的持仓。
+- **红旗**：提示可能有诈的警示信号，比如催你马上买、声称内幕、承诺保证收益。
 
 ## 错题本与决策日记模板
 
@@ -189,3 +221,11 @@
 - [Investor.gov：如何读 10-K](https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k)
 - [Investor.gov：10-K 与 10-Q 的条目清单](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read)
 - [SEC：EDGAR 使用指南](https://www.sec.gov/filings/edgar-guide)：在 EDGAR 里找公司的年报。
+
+**第 15–21 课：估值与判断**
+
+- [Morningstar：如何衡量公司的竞争优势](https://www.morningstar.com/stocks/how-measure-companys-competitive-advantage)：护城河的定义、五种来源和宽、窄评级。
+- [美联储：货币政策的目标和运作方式](https://www.federalreserve.gov/monetarypolicy/monetary-policy-what-are-its-goals-how-does-it-work.htm)
+- [NBER：商业周期日期认定程序的常见问题](https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions)
+- [Investor.gov：拉高出货骗局](https://www.investor.gov/protect-your-investments/fraud/types-fraud/pump-and-dump-schemes)
+- [Investor.gov：想买最新的热门股？先了解基于社交媒体的短线交易风险（2021 年投资者警示）](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-thinking-about-investing-latest-hot-stock-understand-significant-risks-short-term)
